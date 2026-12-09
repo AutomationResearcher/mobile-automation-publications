@@ -163,6 +163,16 @@ Contributions identifying supported, non-destructive mechanisms for unattended s
 
 Useful contributions would include the applicable OS version, documented interface, prerequisites, reproducible procedure, resulting language and locale, and independently verified authentication state.
 
+### Follow-up: validated hybrid language and region workflow (December 5–7, 2026)
+
+The initial investigation did not establish a suitable UI-independent mechanism for changing the primary system language on the passcode-protected test device. Subsequent work nevertheless established a practical hybrid workflow: direct regional preference updates when the current and requested primary language family and script match, and native Settings transitions when the primary language changes. Independent language and region readback and authentication-state verification remain necessary.
+
+The consolidated research record describes a seven-configuration sequence (US English, Canadian English, Polish, Simplified Chinese, Traditional Chinese, Arabic, and restoration to US English) completed in 4 minutes 43 seconds. The initial configuration required no change; the Canadian configuration required only a region change; the remaining five transitions used the native language-change path. All recorded locale verifications and session cleanup succeeded. The measured readiness intervals for the five native transitions were 6.884, 13.135, 8.127, 7.069 and 6.895 seconds (mean 8.422 seconds). These are readiness measurements in the recorded automation procedure, not pure SpringBoard restart durations or a general performance guarantee. The seven configurations include the initial and final US English states, not seven distinct locales.
+
+Subsequent investigation found two cases in which the primary language changed successfully despite incomplete SpringBoard event sequences. A fixed expected sequence of log events was therefore insufficient as the sole criterion for readiness. A corrected observer accepted additional correlated evidence while retaining authentication and independent locale checks. Both recorded failures passed replay verification, and the research record reports 24 of 24 evaluator checks passed. A subsequent normal live transition from US English to Arabic completed with readiness reported after 14.703 seconds, verified the target region and resumed Appium operation. The corrected fallback paths have not yet been exercised by a new live intermittent failure; the replay and live results must not be conflated.
+
+This follow-up establishes a workable native-UI alternative under the recorded conditions; it does not contradict the original negative result for direct, UI-independent primary-language switching. The follow-up results are based on the consolidated research record and are not presented as a fresh audit of every original runtime archive. No proprietary automation implementation is included.
+
 ### References
 
 1. Apple — Reviewing Language and Region Settings  

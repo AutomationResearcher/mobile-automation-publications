@@ -11,11 +11,15 @@ Independent technical research into mobile automation, device behavior and relia
 
 - [Wireless iOS Automation: Tunnel Recovery, Command Failure and Appium Session Survival](research/R007-wireless-ios-automation.md)
 
+- [Systematic Numeric Time-Entry Failures in the iOS 24-Hour Time Picker: Evidence of Premature Minute Validation](research/R008-ios-time-picker-minute-validation.md)
+
 ## Citation
 
 Ievgen K. (2026). *Limitations of Unattended System-Wide Language Switching on Passcode-Protected iOS Devices*. Mobile Automation Publications.
 
 Ievgen K. (2026). *Wireless iOS Automation: Tunnel Recovery, Command Failure and Appium Session Survival*. Mobile Automation Publications.
+
+Ievgen K. (2026). *Systematic Numeric Time-Entry Failures in the iOS 24-Hour Time Picker: Evidence of Premature Minute Validation*. Mobile Automation Publications.
 
 ## Licensing
 
